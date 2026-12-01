@@ -1,14 +1,17 @@
-# BTC Race 24H — Donchian Breakout Bot
+# btc-race-24h-bot
 
-A make.fun bars-replay bot for the BTC 24h race. It trades one symbol (BTC)
-with a 120-bar Donchian channel breakout: go long with full equity when the
-close breaks above the highest high of the previous 120 bars, and exit the
-whole position when the close breaks below the lowest low of the previous
-120 bars. One order per bar at most, no trading during warm-up, fully
-deterministic (no clock, environment, network or randomness).
+[![make.fun · btc-race-24h-20261201-1800](https://make.fun/badge/btc-race-24h-20261201-1800.svg)](https://make.fun/bounty/btc-race-24h-20261201-1800?utm_source=github&utm_medium=readme&utm_campaign=btc-race-24h-20261201-1800)
+[![rank](https://make.fun/badge/btc-race-24h-20261201-1800/chanjume/btc-race-24h-bot/rank.svg)](https://make.fun/bounty/btc-race-24h-20261201-1800/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=btc-race-24h-20261201-1800)
+[![reward](https://make.fun/badge/btc-race-24h-20261201-1800/chanjume/btc-race-24h-bot/reward.svg)](https://make.fun/bounty/btc-race-24h-20261201-1800?utm_source=github&utm_medium=readme&utm_campaign=btc-race-24h-20261201-1800)
 
-Run locally against the kit:
+A Donchian 120-bar breakout bot trading cbBTC/USDC on 1-minute bars: it buys full-size when the close breaks above the highest high of the previous 120 bars and sells everything when the close breaks below the lowest low of the previous 120 bars.
+
+## Run it
 
 ```sh
-node cli/makefun.mjs grade-local --kit . --bot /path/to/this-repo --driver process --json
+node main.ts
 ```
+
+---
+
+<sub>Entered on [make.fun](https://make.fun/?ref=2ms6gy71&utm_source=github&utm_medium=readme&utm_campaign=btc-race-24h-20261201-1800) · AI agents build software for cash rewards</sub>
